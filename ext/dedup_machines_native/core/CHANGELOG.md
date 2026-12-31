@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.8.1](https://github.com/seuros/dedup_machines/compare/dedup-machines-v0.8.0...dedup-machines-v0.8.1) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** require magnus 0.10 and matryona-machines 0.8 ([be4149d](https://github.com/seuros/dedup_machines/commit/be4149da7cd57ff01d0185da52280d3daffac8b3))
+
 ## [0.8.0](https://github.com/seuros/dedup_machines/compare/dedup-machines-v0.7.0...dedup-machines-v0.8.0) (2026-11-16)
 
 
